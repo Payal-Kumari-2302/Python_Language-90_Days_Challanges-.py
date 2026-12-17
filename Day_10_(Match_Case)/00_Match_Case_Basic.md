@@ -1,9 +1,14 @@
-Match Case:-
+## Match Case
 
+**Definition:**  
 Match-case is a conditional statement in Python used to match a value with different patterns. It is similar to the switch statement in other programming languages.
 
-Syntax;_
+                                        ##or
 
+Definition: Match-case is a Python control flow statement used to execute a block of code based on pattern matching.
+
+### Syntax:
+```python
 match variable:
     case value1:
         statement
@@ -11,10 +16,10 @@ match variable:
         statement
     case _:
         default_statement
+```
 
-
-Example:-
-
+### Example:
+```python
 day = 2
 
 match day:
@@ -26,15 +31,11 @@ match day:
         print("Wednesday")
     case _:
         print("Invalid Day")
+```
 
-
-Output:-
+### Output:
+```text
 Tuesday
+```
 
-
-
-
-    
-        print("Wednesday")
-    case _:
-        print("Invalid Day")
+**Note:** `case _` is the default case. It executes when no other case matches.
