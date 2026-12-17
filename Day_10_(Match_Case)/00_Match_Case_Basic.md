@@ -1,10 +1,3 @@
-
-
-**Note:** `case _` is the default case. It executes when no other case matches.
-
-
-
-
 # Match Case in Python
 
 ## 1. Definition
@@ -20,6 +13,8 @@ match variable:
     case _:
         default_statement
 ```
+
+
 
 **Note:** `case _` is the default case. It executes when no other case matches.
 
